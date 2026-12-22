@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Walk</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<link rel="stylesheet" href="./style.css">
+<body data-source="" data-steps="0" data-heading="0.0">
+<canvas id="field" aria-hidden="true"></canvas>
+<p id="tag" hidden>REPLAY</p>
+<section id="readout">
+  <p id="r-label"></p>
+  <p id="r-value">—</p>
+</section>
+<div id="legend">
+  <p><span class="key dot"></span>step</p>
+  <p><span class="key ring"></span>start</p>
+</div>
+<p id="clock"></p>
+<script type="module" src="./app.js"></script>
+</html>
